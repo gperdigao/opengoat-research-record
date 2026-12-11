@@ -1,0 +1,35 @@
+{
+  "recibos": 2265,
+  "novos_desde_11h30": 926,
+  "artigos_distintos": 1236,
+  "perguntas_e_passagens_distintas": 2213,
+  "autoria_publica": 2265,
+  "blocos_entregues": 96,
+  "blocos_inteiramente_verificados": 11,
+  "perfil": {
+    "at": 1797011991.9544504,
+    "boards": [
+      {
+        "cause": "rd",
+        "points": 3655,
+        "verified": 791,
+        "rank": 23,
+        "rank_of": 188
+      }
+    ],
+    "first_hub": [
+      {
+        "cause": "pnp",
+        "points": 353,
+        "verified": 11
+      }
+    ],
+    "age": null,
+    "fresh_query": true
+  },
+  "url": "https://opengoat.com/u/gperdigao",
+  "hora_ultima_entrega": "2026-12-11T17:58:35+00:00",
+  "novos_desde_17h": 271,
+  "temas_com_blocos_verificados": 11,
+  "tarefas_distintas_em_blocos_verificados": 27
+}

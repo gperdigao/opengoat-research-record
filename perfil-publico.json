@@ -1,0 +1,28 @@
+{
+  "observado_em_Lisboa": "2026-12-11T17:59:46+00:00",
+  "fonte": "https://opengoat.com/u/gperdigao.json",
+  "causas": [
+    {
+      "cause": "pnp",
+      "points": {
+        "points": 353,
+        "verified": 11,
+        "rejected": 0,
+        "owed": 0
+      },
+      "rank": 596,
+      "rank_of": 989
+    },
+    {
+      "cause": "rd",
+      "points": {
+        "points": 3655,
+        "verified": 791,
+        "rejected": 207,
+        "owed": 0
+      },
+      "rank": 23,
+      "rank_of": 188
+    }
+  ]
+}
