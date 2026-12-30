@@ -1,0 +1,16 @@
+{
+  "observed_on": "2026-12-30",
+  "source": "https://opengoat.com/u/gperdigao.json",
+  "causes": {
+    "pnp": {
+      "account": "gperdigao",
+      "verified": 11,
+      "points": 353
+    },
+    "rd": {
+      "account": "gperdigao",
+      "verified": 2208,
+      "points": 9322
+    }
+  }
+}
